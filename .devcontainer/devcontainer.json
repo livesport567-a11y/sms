@@ -1,0 +1,12 @@
+{
+    "name": "sms",
+    // ... other configuration ...
+
+    "features": {
+        // Add the Flutter Feature here
+        "ghcr.io/devcontainers/features/flutter:1": {
+            "version": "latest"
+        }
+        // ... other features you may have ...
+    }
+}
